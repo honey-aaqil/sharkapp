@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aquatic Seafood Shop</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-dark": "#071777",
+              "primary-medium": "#0c3aa2",
+              accent: "#2DA9DC",
+              highlight: "#49F3F0",
+              secondary: "#7abab4",
+              background: "#d2ceb2",
+              "card-bg": "#e3dfc9",
+              "text-primary": "#071777",
+              "text-secondary": "#7abab4",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "1rem",
+              lg: "1.5rem",
+              xl: "2rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .material-symbols-outlined.filled {
+        font-variation-settings:
+          "FILL" 1,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .bottom-sheet {
+        transform: translateY(100%);
+        transition: transform 0.3s ease-out;
+      }
+      .bottom-sheet.open {
+        transform: translateY(0);
+      }
+    </style>
+<style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-20">
+<header class="sticky top-0 z-20 bg-background/80 backdrop-blur-sm shadow-sm">
+<div class="flex items-center gap-4 p-4">
+<div class="flex flex-1 items-stretch rounded-lg bg-card-bg shadow-inner">
+<div class="text-secondary flex items-center justify-center pl-3">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border-none bg-transparent py-2.5 pl-2 pr-4 text-sm text-text-primary placeholder:text-secondary focus:outline-none focus:ring-0" placeholder="Search for salmon, shrimp..." value=""/>
+</div>
+<button aria-label="Open filters" class="flex size-11 shrink-0 items-center justify-center rounded-lg bg-card-bg text-primary-dark shadow-sm active:bg-highlight/20">
+<span class="material-symbols-outlined text-2xl">filter_list</span>
+</button>
+</div>
+</header>
+<div class="sticky top-[76px] z-10 bg-background pb-3 pt-1">
+<div class="px-4">
+<div class="relative">
+<div class="w-full rounded-lg border border-secondary/50 bg-card-bg text-text-primary shadow-sm">
+<button class="flex w-full items-center justify-between rounded-t-lg py-2.5 pl-4 pr-3 text-sm font-semibold">
+<span>Sort by: Price Low to High</span>
+<span class="material-symbols-outlined text-secondary">expand_less</span>
+</button>
+<div class="border-t border-secondary/50 text-sm">
+<a class="block bg-primary-medium/10 px-4 py-2.5 font-semibold text-primary-dark" href="#">Price Low to High</a>
+<a class="block px-4 py-2.5 text-text-primary hover:bg-black/5" href="#">Price High to Low</a>
+<a class="block px-4 py-2.5 text-text-primary hover:bg-black/5" href="#">Newest</a>
+<a class="block rounded-b-lg px-4 py-2.5 text-text-primary hover:bg-black/5" href="#">Popular</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<main class="flex-1">
+<div class="grid grid-cols-2 gap-4 p-4 sm:grid-cols-3 md:grid-cols-4">
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Wild Atlantic Salmon Fillet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAiMEda6R7TrXOmzxguHGkyeIXNU6hkGqOreR54ednm7cszOhlTFuAJ3FP2OCba299KQ6lGkYCICxe5BFt-bvZQ-TcyPM0eP0DXgsbKVcpH4Yc_fsJ53izvn0Z4CpSzjMbNcdG9jgg9hSG3RdXoNw3Dwvuz-U7epBdMpx8UN_BfU-xyfGqFsV1tpXD1sHpFqJI8sGKWuk6T0VPBwaT9N3neLAEy4PQvPQcpr-fGTXugUvE1Cw-wRsLTolp5XXKtrh510M5ivoEeznZo");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Wild Atlantic Salmon</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$19.99/lb</p>
+<button aria-label="Add Wild Atlantic Salmon to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Jumbo Black Tiger Shrimp" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-SMx1LxlhMAqArV8eY5ykmp5WEYQvJgCLXngXwWBSTvhMuPOLs20t1aJcQnMtY60iFFB13_p2JO1056O4uNAfeyJ1e60AS-dOFtSAw4S-jyYS3IPXaDdKFshQx_SACnS8pBk_RFBsXp2lZ7OM6R_LNj5tzCLHPk48zxxXr07rPryeZMAkB7vQCHWngWjRXxLi_jMuIDHiJxjkV9EuDl5fPxrnWkpY4HAxPRAxt5V0cnC2ODcp5ZpxDGPTPgYd-5Nsz8I58YXZgv9X");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Jumbo Black Tiger Shrimp</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$22.50/lb</p>
+<button aria-label="Add Jumbo Black Tiger Shrimp to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Fresh Blue Mussels" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRfUt9OfEL8HESCT2x_QM4zOrvqMiYh_VgCtWUpFcB4q9rKmSf1k8rLszCtcVmuL08f1Pft1HSbDXkK-WJswNZtdyFglJWAB5-J-DMsUdshqypMJ0nerMlNRE5v4vOXKpMegaOcB29BTRHgF_WsLuo36ioX_YUom0Jn_bd8Qf_QXUoPsax-W-Jh0k6L-YJ7yE841hXsDpr1E1-nO3HkVNpIPqc8cKVeYDn9EnV4xoli-6EXbBNH3OmvhxfqNMYr-prL4qEBw6_OjGV");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Fresh Blue Mussels</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$8.99/lb</p>
+<button aria-label="Add Fresh Blue Mussels to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Live Maine Lobster" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAj7SivXigU2yseYOkfMTIXLFzQnvk8I0-YIrs8usD7pxyC66c11tATGUSV4KlC0fgkLm2AABMpK27NQGF2oK2bHyNplSq345XX96VpEMG2zwojocTUB1PwKYIQcytUnRkgGGdt-8dyFJDjFBKKU0U_vylYP7QgmmlEGfHdsE9g1-jrZACFb_cFEfsZQuxf1i45nMQM3FM_sPzFfrVWcWFR35GzQ0rm_TCGjFRfZSTOHbPFgYkdqh69DpUlx3GbXH9Oa-6cD75A-x6");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Live Maine Lobster</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$25.00/ea</p>
+<button aria-label="Add Live Maine Lobster to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Fresh Sea Scallops" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBzvbDX2-zdCsC5hcFumSjLkaZ5SBtLP17yZtlIinmsSBAwhSFgsH6CIsTpvhCIGHUQ2ahksHZdlqMG6i7Y-mNZTqFxaYql_cbY72oKjPF2WhW4qrJ7hgzrpP7wxMkX3EngBihYYTX5O3PZPIO1Zb0E4PjDb4zDl6RIh35fhaHJNJngCEIFOI7pElTHJccJ8-x8-uwxxzCn4vaoy3dMUpqUGdwKkmlIsZPi5waTIXTWnnejv2feGr8LhdyZw4fOdxA87Q7lynGFDwEV");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Sea Scallops</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$30.00/lb</p>
+<button aria-label="Add Sea Scallops to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Alaskan King Crab Legs" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOXjf7kdw9bENI99NtlGsnuEypNS_meQG34yQLr9wRcwVpKOLUzFUEIteMIT0RlC0c1j53Qn8wBKpvhvUdB6xU7N_jHwaGoSTXWcPjrr4gJ0fPLXNcrr0gukRujWE02qLuvgDN-MOt21G2siL4UyI1q0zaSQIXZ8B-0kGGQ8-9aqKwPFSjAiq5NNaZ2DW5YawTfVuFJEmJqB1tazTXRr3CTTitYBKR89Oy2dmiaWKEfP9gqHPia8aLal9cYAgnu1Xaa5ur4qbhTxII");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Alaskan King Crab Legs</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$45.00/lb</p>
+<button aria-label="Add Alaskan King Crab Legs to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Pacific Oysters" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJul66GDxJhMyjlS9zH7HZnujRK_FZWRyCeP6dLwEpU48QrLkkbwHSW70IosSAgjPNJ4MDSC09pIdzy6bC2GBL5mL6ii2eCsCunzgWwljhteKMBRYcPDMFeJ4jv6Ulqim4rSVMetOCBArsCyYmFlDHyGWGCUm_rrdFHCbyTSvo-GosigDlS1WdjDR5ApRvXq0211y7MGO1_d3UFmE0wPRfPH4Z61PYzDAs1XIjYP3tr0moa0njR-gztEaNzAQzwXv6bTrOnFMrhp1z");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Pacific Oysters</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$2.50/ea</p>
+<button aria-label="Add Pacific Oysters to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-bg p-3 shadow-md">
+<div class="relative w-full overflow-hidden rounded-md bg-center bg-no-repeat aspect-square bg-cover" data-alt="Fresh Ahi Tuna Steaks" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZlVKPED4-GnwCYUU_HJ_4mGg0rReEMSvwyFwZhx6svPl4GPUwMulfUuGdlg_9V3pnx7Fp7OOFmwfzz-Ts7AjB9YQf7YaxGlgLmePJm1g09PA9nz3dNCHwNomemefd0KvKAidFh4NOI5VOw113qLWnyu2r5FPcAWN4CAhbhdxFdqVu6v83rv9rp-oEzYhKHBCaiQRk43YxI5mMKPtnqW22w1ADzONld4hN-Jo5ruTX6kzEil15jprQecAuItBABJpr-yCYE2hCY7J4");'></div>
+<div>
+<p class="text-text-primary text-sm font-medium leading-tight line-clamp-2">Ahi Tuna Steaks</p>
+<div class="flex items-center justify-between mt-1">
+<p class="text-text-primary text-base font-bold">$28.99/lb</p>
+<button aria-label="Add Ahi Tuna Steaks to cart" class="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent text-white shadow active:bg-accent/80">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed inset-0 z-30 bg-black/40" style="display: none"></div>
+<div class="bottom-sheet fixed bottom-20 left-0 right-0 z-40 flex flex-col rounded-t-lg bg-card-bg shadow-2xl open">
+<div class="flex items-center justify-between p-4 border-b border-secondary/20">
+<h3 class="text-lg font-bold text-text-primary">Filters</h3>
+<button aria-label="Close filters" class="text-secondary">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-1 p-4 space-y-6 overflow-y-auto">
+<div>
+<label class="block text-sm font-semibold text-text-primary mb-2" for="price-range">Price Range</label>
+<input class="w-full h-2 bg-secondary/30 rounded-full appearance-none cursor-pointer accent-primary-medium" id="price-range" type="range"/>
+<div class="flex justify-between text-xs text-text-primary mt-1">
+<span>$5</span>
+<span>$50+</span>
+</div>
+</div>
+<div>
+<label class="flex items-center justify-between cursor-pointer">
+<span class="text-sm font-semibold text-text-primary">In Stock Only</span>
+<div class="relative">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-secondary/30 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border after:border-gray-300 after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-medium"></div>
+</div>
+</label>
+</div>
+<div>
+<h4 class="text-sm font-semibold text-text-primary mb-2">Category</h4>
+<div class="flex flex-wrap gap-2">
+<button class="rounded-full px-4 py-2 text-sm font-semibold bg-primary-medium text-white shadow">Fish</button>
+<button class="rounded-full px-4 py-2 text-sm font-semibold bg-background text-text-primary shadow-sm active:bg-highlight/30">Shellfish</button>
+<button class="rounded-full px-4 py-2 text-sm font-semibold bg-background text-text-primary shadow-sm active:bg-highlight/30">Oysters</button>
+<button class="rounded-full px-4 py-2 text-sm font-semibold bg-background text-text-primary shadow-sm active:bg-highlight/30">Specials</button>
+<button class="rounded-full px-4 py-2 text-sm font-semibold bg-background text-text-primary shadow-sm active:bg-highlight/30">Crustaceans</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 p-4 border-t border-secondary/20">
+<button class="rounded-lg py-3 text-center text-sm font-bold bg-background text-primary-dark shadow-sm active:bg-highlight/30">Reset</button>
+<button class="rounded-lg py-3 text-center text-sm font-bold bg-primary-medium text-white shadow active:bg-primary-medium/80">Apply Filters</button>
+</div>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 z-20 border-t border-secondary/20 bg-card-bg/80 backdrop-blur-sm">
+<div class="mx-auto flex h-20 max-w-md justify-around">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-center text-primary-dark" href="#">
+<span class="material-symbols-outlined filled">home</span>
+<span class="text-xs font-bold">Home</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-center text-text-secondary" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="text-xs font-medium">Shop</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-center text-text-secondary" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-xs font-medium">Cart</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-center text-text-secondary" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-xs font-medium">Account</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

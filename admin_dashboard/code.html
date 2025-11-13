@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Seafood PWA - Admin Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#071777",
+            "primary-medium": "#0c3aa2",
+            "accent": "#2DA9DC",
+            "highlight": "#49F3F0",
+            "secondary": "#7abab4",
+            "background": "#d2ceb2",
+            "text-primary": "#071777",
+            "background-light": "#f5f6f8",
+            "background-dark": "#101322"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full">
+<!-- Navigation Drawer (Desktop) -->
+<aside class="hidden lg:flex w-64 flex-col gap-4 bg-white/70 dark:bg-background-dark/50 p-4 border-r border-black/10 dark:border-white/10">
+<div class="flex items-center gap-3 px-2 py-4">
+<span class="material-symbols-outlined text-primary-medium dark:text-accent text-3xl">waves</span>
+<p class="text-text-primary dark:text-white text-xl font-bold">AquaFresh</p>
+</div>
+<ul class="flex flex-col gap-2">
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 bg-primary-medium/20 dark:bg-accent/20" href="#">
+<span class="material-symbols-outlined text-primary-medium dark:text-accent">dashboard</span>
+<p class="text-primary-medium dark:text-white text-base font-bold truncate">Dashboard</p>
+</a>
+</li>
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-secondary">receipt_long</span>
+<p class="text-text-primary dark:text-secondary text-base font-medium truncate">Orders</p>
+</a>
+</li>
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-secondary">inventory_2</span>
+<p class="text-text-primary dark:text-secondary text-base font-medium truncate">Inventory</p>
+</a>
+</li>
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-secondary">phishing</span>
+<p class="text-text-primary dark:text-secondary text-base font-medium truncate">Products</p>
+</a>
+</li>
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-secondary">groups</span>
+<p class="text-text-primary dark:text-secondary text-base font-medium truncate">Customers</p>
+</a>
+</li>
+<li>
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-secondary">analytics</span>
+<p class="text-text-primary dark:text-secondary text-base font-medium truncate">Analytics</p>
+</a>
+</li>
+</ul>
+<div class="mt-auto">
+<a class="flex h-12 items-center gap-4 rounded-lg px-4 hover:bg-black/5 dark:hover:bg-white/5" href="#">
+<span class="material-symbols-outlined text-text-primary dark:text-secondary">settings</span>
+<p class="text-text-primary dark:text-secondary text-base font-medium truncate">Settings</p>
+</a>
+</div>
+</aside>
+<main class="flex flex-1 flex-col">
+<!-- Top App Bar -->
+<header class="flex h-16 shrink-0 items-center justify-between border-b border-black/10 dark:border-white/10 bg-white/70 dark:bg-background-dark/50 p-4">
+<button class="lg:hidden text-text-primary dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="hidden text-text-primary dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] sm:block">Admin Dashboard</h1>
+<div class="flex items-center gap-4 ml-auto">
+<button class="text-text-primary dark:text-white">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="flex items-center gap-2">
+<img class="h-8 w-8 rounded-full object-cover" data-alt="User avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDukX3zJQ4-nOQ8uK9AykFaAtX1DaszDTIRaDQsamEV6SZi_s0yxQZdtE4bce6FP42MJEkbDNigxp9FyDY9B9UMB9Ba8jvQArL2ylB8inLKEj2p88y419LdauGA3H4u71va-0L_uUqX1hXp6NKHW36Iv2FkhT_p4G3QnYK3BYdriAsn1hENgZg-mG8bN4ZP36njlm1Cw9M092JEtYKXMxTK2SYyY6ysx8SeHT9Y1-V0OCEzKVy_ex1JjfaP-VVtKlTsG5orj1LGphm"/>
+<div class="hidden sm:flex flex-col text-right">
+<p class="text-sm font-semibold text-text-primary dark:text-white">Admin User</p>
+<p class="text-xs text-secondary dark:text-secondary">admin@aquafresh.com</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<div class="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8">
+<!-- Stats Section -->
+<section class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-background-dark/60 p-6 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-text-primary dark:text-secondary text-base font-medium">Total Sales</p>
+<span class="material-symbols-outlined text-secondary text-2xl">paid</span>
+</div>
+<p class="text-text-primary dark:text-white text-3xl font-bold leading-tight">$12,350</p>
+<p class="text-green-600 text-sm font-medium leading-normal">+12.5% this month</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-background-dark/60 p-6 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-text-primary dark:text-secondary text-base font-medium">New Orders</p>
+<span class="material-symbols-outlined text-secondary text-2xl">shopping_cart</span>
+</div>
+<p class="text-text-primary dark:text-white text-3xl font-bold leading-tight">42</p>
+<p class="text-green-600 text-sm font-medium leading-normal">+5 today</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-background-dark/60 p-6 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-text-primary dark:text-secondary text-base font-medium">Fish in Stock</p>
+<span class="material-symbols-outlined text-secondary text-2xl">phishing</span>
+</div>
+<p class="text-text-primary dark:text-white text-3xl font-bold leading-tight">218 Units</p>
+<p class="text-red-500 text-sm font-medium leading-normal">3 items low stock</p>
+</div>
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-background-dark/60 p-6 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-text-primary dark:text-secondary text-base font-medium">New Customers</p>
+<span class="material-symbols-outlined text-secondary text-2xl">person_add</span>
+</div>
+<p class="text-text-primary dark:text-white text-3xl font-bold leading-tight">15</p>
+<p class="text-green-600 text-sm font-medium leading-normal">+8.1% this week</p>
+</div>
+</section>
+<!-- Recent Orders Section -->
+<section class="mt-8">
+<div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+<h2 class="text-text-primary dark:text-white text-2xl font-bold">Recent Orders</h2>
+<div class="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:items-center">
+<label class="flex flex-col min-w-40 h-11 w-full sm:w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-white dark:bg-background-dark/60 shadow-sm">
+<div class="text-secondary dark:text-secondary flex items-center justify-center pl-3">
+<span class="material-symbols-outlined text-2xl">search</span>
+</div>
+<input class="form-input w-full flex-1 resize-none overflow-hidden rounded-r-lg border-none bg-transparent text-text-primary dark:text-white placeholder:text-secondary focus:outline-none focus:ring-0 text-base" placeholder="Search orders..."/>
+</div>
+</label>
+<button class="flex h-11 items-center justify-center gap-2 rounded-lg bg-accent px-4 text-white shadow-sm hover:opacity-90">
+<span class="material-symbols-outlined">download</span>
+<span>Export</span>
+</button>
+</div>
+</div>
+<!-- Orders Table/List -->
+<div class="mt-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-sm overflow-hidden">
+<!-- Desktop Table -->
+<div class="hidden md:block">
+<table class="w-full text-left">
+<thead class="border-b border-black/10 dark:border-white/10">
+<tr>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Order ID</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Customer</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Date</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Total</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white">#A1201</td>
+<td class="p-4 text-text-primary dark:text-white">John Doe</td>
+<td class="p-4 text-secondary">2023-10-27</td>
+<td class="p-4 font-medium text-text-primary dark:text-white">$125.50</td>
+<td class="p-4"><span class="rounded-full bg-highlight/20 px-3 py-1 text-xs font-semibold text-cyan-800 dark:text-highlight">Shipped</span></td>
+</tr>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white">#A1200</td>
+<td class="p-4 text-text-primary dark:text-white">Jane Smith</td>
+<td class="p-4 text-secondary">2023-10-27</td>
+<td class="p-4 font-medium text-text-primary dark:text-white">$89.00</td>
+<td class="p-4"><span class="rounded-full bg-green-500/20 px-3 py-1 text-xs font-semibold text-green-800 dark:text-green-300">Delivered</span></td>
+</tr>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white">#A1199</td>
+<td class="p-4 text-text-primary dark:text-white">Mike Johnson</td>
+<td class="p-4 text-secondary">2023-10-26</td>
+<td class="p-4 font-medium text-text-primary dark:text-white">$210.00</td>
+<td class="p-4"><span class="rounded-full bg-yellow-500/20 px-3 py-1 text-xs font-semibold text-yellow-800 dark:text-yellow-300">Pending</span></td>
+</tr>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white">#A1198</td>
+<td class="p-4 text-text-primary dark:text-white">Emily White</td>
+<td class="p-4 text-secondary">2023-10-25</td>
+<td class="p-4 font-medium text-text-primary dark:text-white">$45.20</td>
+<td class="p-4"><span class="rounded-full bg-green-500/20 px-3 py-1 text-xs font-semibold text-green-800 dark:text-green-300">Delivered</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Mobile Card List -->
+<div class="md:hidden flex flex-col divide-y divide-black/5 dark:divide-white/5">
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<p class="font-bold text-text-primary dark:text-white">#A1201 - John Doe</p>
+<p class="font-bold text-text-primary dark:text-white">$125.50</p>
+</div>
+<div class="flex justify-between items-center text-sm">
+<p class="text-secondary">2023-10-27</p>
+<span class="rounded-full bg-highlight/20 px-3 py-1 text-xs font-semibold text-cyan-800 dark:text-highlight">Shipped</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<p class="font-bold text-text-primary dark:text-white">#A1200 - Jane Smith</p>
+<p class="font-bold text-text-primary dark:text-white">$89.00</p>
+</div>
+<div class="flex justify-between items-center text-sm">
+<p class="text-secondary">2023-10-27</p>
+<span class="rounded-full bg-green-500/20 px-3 py-1 text-xs font-semibold text-green-800 dark:text-green-300">Delivered</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-center mb-2">
+<p class="font-bold text-text-primary dark:text-white">#A1199 - Mike Johnson</p>
+<p class="font-bold text-text-primary dark:text-white">$210.00</p>
+</div>
+<div class="flex justify-between items-center text-sm">
+<p class="text-secondary">2023-10-26</p>
+<span class="rounded-full bg-yellow-500/20 px-3 py-1 text-xs font-semibold text-yellow-800 dark:text-yellow-300">Pending</span>
+</div>
+</div>
+</div>
+<div class="p-4 text-center border-t border-black/5 dark:border-white/5">
+<a class="text-sm font-semibold text-primary-medium dark:text-accent hover:underline" href="#">View All Orders</a>
+</div>
+</div>
+</section>
+<!-- Inventory Overview -->
+<section class="mt-8">
+<div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+<h2 class="text-text-primary dark:text-white text-2xl font-bold">Inventory Overview</h2>
+<button class="flex h-11 items-center justify-center gap-2 rounded-lg bg-primary-medium px-5 text-white shadow-sm hover:opacity-90">
+<span class="material-symbols-outlined">add</span>
+<span>Add New Product</span>
+</button>
+</div>
+<!-- Inventory Table -->
+<div class="mt-4 rounded-xl bg-white dark:bg-background-dark/60 shadow-sm overflow-x-auto">
+<table class="w-full text-left">
+<thead class="border-b border-black/10 dark:border-white/10">
+<tr>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Product</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary hidden sm:table-cell">SKU</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary">Stock</th>
+<th class="p-4 text-sm font-semibold text-secondary dark:text-secondary text-right">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white whitespace-nowrap">Atlantic Salmon</td>
+<td class="p-4 text-secondary hidden sm:table-cell">AS-001</td>
+<td class="p-4 font-medium text-text-primary dark:text-white">45</td>
+<td class="p-4 flex justify-end">
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 rounded-full peer peer-focus:ring-2 peer-focus:ring-accent/50 dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-accent"></div>
+</label>
+</td>
+</tr>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white whitespace-nowrap">Bluefin Tuna</td>
+<td class="p-4 text-secondary hidden sm:table-cell">BT-003</td>
+<td class="p-4 font-medium text-red-500">8</td>
+<td class="p-4 flex justify-end">
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 rounded-full peer peer-focus:ring-2 peer-focus:ring-accent/50 dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-accent"></div>
+</label>
+</td>
+</tr>
+<tr class="border-b border-black/5 dark:border-white/5">
+<td class="p-4 font-medium text-text-primary dark:text-white whitespace-nowrap">Mahi-mahi</td>
+<td class="p-4 text-secondary hidden sm:table-cell">MM-012</td>
+<td class="p-4 font-medium text-text-primary dark:text-white">0</td>
+<td class="p-4 flex justify-end">
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 rounded-full peer peer-focus:ring-2 peer-focus:ring-accent/50 dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-accent"></div>
+</label>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

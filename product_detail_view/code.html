@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fresh Atlantic Salmon - Product Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+    }
+    html {
+      scroll-padding-bottom: 100px;
+    }
+  </style>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "primary-dark": "#071777",
+            "primary-medium": "#0c3aa2",
+            "accent": "#2DA9DC",
+            "highlight": "#49F3F0",
+            "secondary": "#7abab4",
+            "background": "#d2ceb2",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "1.5rem",
+            "xl": "2rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-display">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-28">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 flex items-center justify-between bg-background/80 p-4 pb-2 backdrop-blur-sm">
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-primary-medium">
+<span class="material-symbols-outlined text-3xl">arrow_back</span>
+</button>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em] text-primary-dark">Fresh Atlantic Salmon</h2>
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-primary-medium">
+<span class="material-symbols-outlined text-2xl">share</span>
+</button>
+</header>
+<main class="flex flex-col">
+<!-- Header Image Carousel -->
+<div class="relative w-full">
+<div class="bg-cover bg-center flex min-h-80 flex-col justify-end overflow-hidden" data-alt="Close-up of a fresh, vibrant orange salmon fillet on a bed of ice" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 35%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-LvjKUGugSi4ygGaaPyK5nqYJAsnxj6rMHMNnUcERgXUZTzSsPuppERCEmwKHMmXOoLKHqjcxMXtuvsRyKIS8XpVtOR3AEMEVF5tzplK8qjPNqR49acVz_zKABuMWaN1TnDI45bi6fCNfQuOqA3nB2SJtL-y8TnMjrQan0Jiky4-R7-o7mRZCh43mm9-IY0tu5pMZQEYx21O9Csp7DAbDaAAwv2PnbIHe8eNBp2x-A-mX3vYf2ebt7xpCQELndAu7TCt8P7oI955w");'>
+<div class="flex justify-center gap-2 p-5">
+<div class="h-2 w-2 rounded-full bg-white"></div>
+<div class="h-2 w-2 rounded-full bg-white opacity-50"></div>
+<div class="h-2 w-2 rounded-full bg-white opacity-50"></div>
+<div class="h-2 w-2 rounded-full bg-white opacity-50"></div>
+</div>
+</div>
+</div>
+<!-- Product Info Block -->
+<div class="flex flex-col gap-1 px-4 pt-6">
+<h1 class="text-primary-dark text-3xl font-bold leading-tight tracking-tight">Fresh Atlantic Salmon</h1>
+<h2 class="text-primary-dark text-[22px] font-bold leading-tight tracking-[-0.015em]">$19.99 / kg</h2>
+<p class="inline-flex w-fit items-center rounded-full bg-secondary/30 px-3 py-1 text-sm font-medium text-primary-dark">In Stock</p>
+</div>
+<!-- Selection & Quantity Controls -->
+<div class="space-y-4 px-4 pt-6">
+<div class="flex items-center gap-3">
+<button class="flex-1 cursor-pointer rounded-full bg-accent px-4 py-3 text-center text-sm font-bold text-white shadow-sm">Quantity (pieces)</button>
+<button class="flex-1 cursor-pointer rounded-full bg-white px-4 py-3 text-center text-sm font-bold text-primary-medium shadow-sm">Weight (kg)</button>
+</div>
+<div class="flex items-center justify-between rounded-full bg-white p-2 shadow-sm">
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-accent/20 text-accent">
+<span class="material-symbols-outlined text-3xl">remove</span>
+</button>
+<span class="text-xl font-bold text-primary-dark">2</span>
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</div>
+<!-- Information Accordions -->
+<div class="flex flex-col gap-3 px-4 pt-8">
+<div class="rounded-lg border border-secondary/50 bg-white/50 shadow-sm">
+<button class="flex w-full items-center justify-between p-4 text-left">
+<h3 class="font-bold text-primary-medium">Description</h3>
+<span class="material-symbols-outlined text-primary-medium transition-transform">expand_more</span>
+</button>
+<div class="px-4 pb-4 text-sm text-primary-dark/80">
+<p>Our Fresh Atlantic Salmon is renowned for its vibrant color, rich flavor, and delicate, flaky texture. Sourced from the cold, clear waters of the North Atlantic, it's an excellent source of Omega-3 fatty acids. Perfect for grilling, baking, or pan-searing for a healthy and delicious meal.</p>
+</div>
+</div>
+<div class="rounded-lg border border-secondary/50 bg-white/50 shadow-sm">
+<button class="flex w-full items-center justify-between p-4 text-left">
+<h3 class="font-bold text-primary-medium">Nutritional Info</h3>
+<span class="material-symbols-outlined text-primary-medium transition-transform">expand_more</span>
+</button>
+</div>
+<div class="rounded-lg border border-secondary/50 bg-white/50 shadow-sm">
+<button class="flex w-full items-center justify-between p-4 text-left">
+<h3 class="font-bold text-primary-medium">Source</h3>
+<span class="material-symbols-outlined text-primary-medium transition-transform">expand_more</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Sticky Footer -->
+<footer class="fixed bottom-0 left-0 z-20 w-full bg-background/80 p-4 backdrop-blur-sm">
+<button class="w-full rounded-full bg-primary-dark py-4 text-center text-lg font-bold text-white shadow-lg shadow-primary-dark/30">
+        Add to Cart
+      </button>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AquaFresh - Fresh Seafood Delivered</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#0c3aa2", // Primary Medium
+              "primary-dark": "#071777",
+              "accent": "#2DA9DC",
+              "highlight": "#49F3F0",
+              "secondary": "#7abab4",
+              "background-light": "#d2ceb2", // Light Sand
+              "background-dark": "#101622",
+              "card-light": "#fdfcf7",
+              "card-dark": "#1a2233"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-50 flex items-center bg-primary-dark p-4 justify-between shadow-lg gap-4">
+<div class="flex items-center gap-2 shrink-0">
+<span class="material-symbols-outlined text-highlight text-3xl">waves</span>
+<h1 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">AquaFresh</h1>
+</div>
+<div class="flex-grow">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-white/60">search</span>
+<input class="w-full rounded-full bg-white/10 h-10 pl-10 pr-4 text-white placeholder:text-white/60 border-0 focus:ring-2 focus:ring-highlight/50" placeholder="Search" type="text"/>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden snap-x snap-mandatory">
+<div class="flex w-full items-stretch p-4 pt-6 gap-4">
+<div class="flex min-w-full flex-1 flex-col justify-end gap-4 rounded-lg bg-center bg-no-repeat bg-cover p-6 h-56" data-alt="A vibrant image of freshly caught salmon on ice." style='background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7KXbrSY2Ch1iX2r4pKc5sDs9Yq76RKgUqkF8XukusPj6Iy9bUVfaNK_cQXbBSuhVsYqNIAQ-fmc2uKPG16z7V9tJNiUMjCSTpKRmZWhg8wGB5LPToRIJ1hoZgYEYnYT1ADxOqAMmcNcYgMaaSYa9WfZfC9Mrb5QT5g4dgDbp2d1GtS_2rIDiMo7JF_jlWa277xl7vg6rJMu8aYkrGW432hsaqOHd1wrAvW3lmSgIehiUoooZq0PtvdRlYN9lycNJaRsq1QRtxjcGL");'>
+<div>
+<p class="text-white text-2xl font-bold leading-tight">Fresh Catch of the Day</p>
+<p class="text-gray-200 text-sm font-normal leading-normal">The best from the sea, delivered to you.</p>
+</div>
+</div>
+<div class="flex min-w-full flex-1 flex-col justify-end gap-4 rounded-lg bg-center bg-no-repeat bg-cover p-6 h-56" data-alt="A delivery van driving quickly with a motion blur effect." style='background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCi-Bz-2_4D6yoBF9lfJcqYBd7bIUMtY5UqyWXn_HM5mtI0YJMg-ffTzeDNzDrneIl-l52EyAv7qM8_cczaykkIolzlEzZHkQJaV1q82USdnxCi7UVHRtBowEpsWYAbwnN0SNqITEWdXAB-iw93MhlhPs0laj5HvC7y_9ibwJpk-2scA9mxbv0JkpW2SrF02Kz4YLI3HfeueaPsvDj3SUixsWtt22_ocFgK78qs3VEZ05WXI1S1x_51lKEjRuQgNLtzRk5p8qfr9VSM");'>
+<div>
+<p class="text-white text-2xl font-bold leading-tight">Free Delivery Over $50</p>
+<p class="text-gray-200 text-sm font-normal leading-normal">Get your seafood fresh and fast.</p>
+</div>
+</div>
+<div class="flex min-w-full flex-1 flex-col justify-end gap-4 rounded-lg bg-center bg-no-repeat bg-cover p-6 h-56" data-alt="A fishing boat on calm ocean waters at sunrise." style='background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6WWl7wJutQEFi42w1cXMModGHsgrfcs2ncD6WYDkJ_jGpLgSVEE-CVE9__cxpHInsM8SqXy_1IUMZXg8GO3bDI-DLJKo0M5-eYZnQgRh8uvWdXJIbOXC_nyp6pJEj8u2LWn7oPILLEEsjAk3V48harrHY19qcOFRaEbN9isnUc7yeUlXubjIFtsjbaoraSh3NogOnFWi9vt7gKqHbsMPQMs4z4Px5AoaRpcwyvEw9niXNo5tpgd2u9ZQxju2iT1k2OahRwJgyATnm");'>
+<div>
+<p class="text-white text-2xl font-bold leading-tight">Sustainable &amp; Sourced</p>
+<p class="text-gray-200 text-sm font-normal leading-normal">Supporting local fisheries and healthy oceans.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-3 px-4 py-2 overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white pl-5 pr-5 shadow-sm">
+<p class="text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark text-primary-dark dark:text-white pl-5 pr-5">
+<p class="text-sm font-medium leading-normal">Whole Fish</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark text-primary-dark dark:text-white pl-5 pr-5">
+<p class="text-sm font-medium leading-normal">Fillets</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark text-primary-dark dark:text-white pl-5 pr-5">
+<p class="text-sm font-medium leading-normal">Shellfish</p>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-card-light dark:bg-card-dark text-primary-dark dark:text-white pl-5 pr-5">
+<p class="text-sm font-medium leading-normal">Smoked</p>
+</button>
+</div>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch px-4 pt-6 pb-2 gap-4">
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg bg-card-light dark:bg-card-dark shadow-sm min-w-40 p-4 items-center text-center">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary dark:text-accent">
+<span class="material-symbols-outlined text-3xl">anchor</span>
+</div>
+<div>
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Direct from Dock</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Peak freshness</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg bg-card-light dark:bg-card-dark shadow-sm min-w-40 p-4 items-center text-center">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary dark:text-accent">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<div>
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Quality Guaranteed</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal">Only the best</p>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-3 rounded-lg bg-card-light dark:bg-card-dark shadow-sm min-w-40 p-4 items-center text-center">
+<div class="flex items-center justify-center size-12 rounded-full bg-primary/20 text-primary dark:text-accent">
+<span class="material-symbols-outlined text-3xl">local_shipping</span>
+</div>
+<div>
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Fast Delivery</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal">To your door</p>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-primary-dark dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Our Bestsellers</h2>
+<div class="grid grid-cols-2 gap-4 px-4 pb-24">
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-3 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-md" data-alt="A fresh, pink Atlantic salmon fillet on a white background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGdEbFc9KMk8jmrg9luSJDOA1siIdCRUqtONZS7khzrKc6hd75A7hU-OZeyH5AhkMP7EnzuqJZ_TYqG2mFvKAVRUF2uh_D_bXaLpzo9VFEPec7xhrKTfOa2pxsLx9Q9SjbwLB497m2yFfY-jvU8EwRmOZrr_JtOfP26A6L-FD_JCF4wwfi_8qsrq7CU9kZJ8Kv8_7vAB1lk3qC9S9sAS7eYkPhApzIj-3T52Rtk7DGxaZ7BgXA2mvD83wRMgjpE0xmoPYNBsTI5HQ_");'></div>
+<div class="flex flex-col flex-grow">
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Atlantic Salmon</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal flex-grow">$18.99 / lb</p>
+</div>
+<button class="flex min-w-full max-w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] gap-2 mt-2">
+<span class="truncate">Add to Cart</span>
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-3 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-md" data-alt="A close-up of fresh, plump sea scallops." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsHHD4056tfOg9-DQrrnbtR-VO0Ybwz9Rb-SRDMsYHwdg_qCrU2xOQRoK-JlRLpk5F_ZXvqhIXCyPCV6bjEvPpBVYB1ldTEOorV6TY6egT0M5nVmlP7c2shK67eek7JsQqF8I8D6dPjFlUuAyBUSKY1mhbioj4EmZkPfQOfRlZ1oihx5kwAM93FA_Uru4Wg_Gq1zqV_OJ5wGERdTyWqfGkPdM5D3Lwb1pd4vc9AOGx7tjFlncU08KD0Q-QficRYeTBR4V1UJMkXwML");'></div>
+<div class="flex flex-col flex-grow">
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Jumbo Scallops</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal flex-grow">$24.99 / lb</p>
+</div>
+<button class="flex min-w-full max-w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] gap-2 mt-2">
+<span class="truncate">Add to Cart</span>
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-3 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-md" data-alt="Cooked red lobsters ready to be eaten." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqpVkaA1B-JR1SKAVv_pXW7Iou5lloUUxJGIVNB5WqqGXLk6R-G43gOH110S4gqsTNknGAXLhAkPsMhQ51XHRnFMm7WKWUyAIdZj0sKigzJKbfmLUZB18v8I6QmEIkGTA5gUoxfIfTh3L98HxAZ_IOghBmVkwrjGZdFOML5qNKV88QwNv0s0dVF9f1GjnTNxlWua_eh_iOc5_o2QvzfxH2t9hJCRxnWPMenyhNSSwcdvr2Fplx5Dx2vyf1dvUiMu8TakRLR0m3Prso");'></div>
+<div class="flex flex-col flex-grow">
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Wild Lobster Tail</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal flex-grow">$29.99 each</p>
+</div>
+<button class="flex min-w-full max-w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] gap-2 mt-2">
+<span class="truncate">Add to Cart</span>
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col gap-2 rounded-lg bg-card-light dark:bg-card-dark p-3 shadow-sm">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-md" data-alt="A whole fresh tuna fish on a bed of ice." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvB7om8So7Zb3xRnMG7SAPRSX6JZu8FUx5BZrev8_tG0uJGIVI_ulUvTrBwSeJr2U6HN2U3lXOpsZTfWDCoECMw_W5wv_Gdcp22BcuKeRrlLT_Du38866NyjRk90kdqtoa7fVoGiArdrHLSXOe9sV0olkPb06dKKQgfZFSOda2deZUWjPmWhI4s_b_1ZnlDalvLC9mB0E8fB9RVkCQqsp1vRrxUR8G3_v3K4rvDvfrH0aHDdwyIo2wuvuPjxskem1Oiiw1V3Qa2sOP");'></div>
+<div class="flex flex-col flex-grow">
+<p class="text-primary-dark dark:text-white text-base font-bold leading-normal">Ahi Tuna Steaks</p>
+<p class="text-secondary dark:text-gray-400 text-sm font-normal leading-normal flex-grow">$21.99 / lb</p>
+</div>
+<button class="flex min-w-full max-w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] gap-2 mt-2">
+<span class="truncate">Add to Cart</span>
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 h-20 bg-card-light/90 dark:bg-card-dark/90 backdrop-blur-lg border-t border-secondary/20 dark:border-white/10 flex justify-around items-center z-50">
+<a class="flex flex-col items-center justify-center text-primary dark:text-accent w-full gap-1" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-gray-400 w-full gap-1" href="#">
+<span class="material-symbols-outlined">category</span>
+<span class="text-xs font-medium">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-gray-400 w-full gap-1" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-xs font-medium">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-gray-400 w-full gap-1" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-xs font-medium">Account</span>
+</a>
+</nav>
+</div>
+</body></html>

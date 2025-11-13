@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Payment Method - Checkout</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#071777",
+            "primary-medium": "#0c3aa2",
+            "accent": "#2DA9DC",
+            "highlight": "#49F3F0",
+            "secondary": "#7abab4",
+            "background-light": "#d2ceb2",
+            "background-dark": "#101622",
+            "surface-light": "#f6f6f8",
+            "surface-dark": "#1a2233",
+            "text-light": "#071777",
+            "text-dark": "#f6f6f8",
+            "text-subtle-light": "#7abab4",
+            "text-subtle-dark": "#a0aec0",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "1rem",
+            "lg": "1.5rem",
+            "xl": "2rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    /* Custom radio button style */
+    .custom-radio {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: transparent;
+      margin: 0;
+      font: inherit;
+      width: 1.25rem;
+      height: 1.25rem;
+      border: 0.15rem solid #7abab4;
+      border-radius: 9999px;
+      transform: translateY(-0.075em);
+      display: grid;
+      place-content: center;
+    }
+
+    .custom-radio::before {
+      content: "";
+      width: 0.65rem;
+      height: 0.65rem;
+      border-radius: 9999px;
+      transform: scale(0);
+      transition: 120ms transform ease-in-out;
+      box-shadow: inset 1em 1em #2DA9DC;
+    }
+
+    .custom-radio:checked::before {
+      transform: scale(1);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center p-4">
+<button class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-primary dark:text-text-dark">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight text-primary dark:text-text-dark">Checkout</h1>
+<div class="h-10 w-10 shrink-0"></div> <!-- Spacer for balance -->
+</header>
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-3">
+<div class="h-2 w-8 rounded-full bg-secondary/50 dark:bg-text-subtle-dark/50"></div>
+<div class="h-2 w-8 rounded-full bg-accent"></div>
+<div class="h-2 w-8 rounded-full bg-secondary/50 dark:bg-text-subtle-dark/50"></div>
+</div>
+<p class="text-center text-sm font-medium text-secondary dark:text-text-subtle-dark">Step 2: Payment</p>
+<!-- Main Content -->
+<main class="flex-1 px-4 pb-32">
+<!-- Headline Text -->
+<h2 class="tracking-light text-[32px] font-bold leading-tight pt-6 pb-2 text-primary dark:text-text-dark text-left">Choose a Payment Method</h2>
+<!-- Radio List -->
+<div class="flex flex-col gap-4 py-4">
+<label class="flex cursor-pointer items-center gap-4 rounded-lg border-2 border-transparent bg-surface-light p-4 shadow-sm ring-1 ring-inset ring-secondary/20 has-[:checked]:border-accent has-[:checked]:ring-accent dark:bg-surface-dark dark:ring-white/10 dark:has-[:checked]:border-accent dark:has-[:checked]:ring-accent" for="cash">
+<div class="flex items-center justify-center rounded-full bg-secondary/10 p-3 text-secondary dark:bg-secondary/20 dark:text-secondary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-base font-bold text-text-light dark:text-text-dark">Cash on Delivery</p>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">Pay with cash when your order arrives.</p>
+</div>
+<input checked="" class="custom-radio" id="cash" name="payment_method" type="radio" value="cash"/>
+</label>
+<label class="flex cursor-pointer items-center gap-4 rounded-lg border-2 border-transparent bg-surface-light p-4 shadow-sm ring-1 ring-inset ring-secondary/20 has-[:checked]:border-accent has-[:checked]:ring-accent dark:bg-surface-dark dark:ring-white/10 dark:has-[:checked]:border-accent dark:has-[:checked]:ring-accent" for="online">
+<div class="flex items-center justify-center rounded-full bg-secondary/10 p-3 text-secondary dark:bg-secondary/20 dark:text-secondary">
+<span class="material-symbols-outlined">credit_card</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-base font-bold text-text-light dark:text-text-dark">Online Payment</p>
+<p class="text-sm text-text-subtle-light dark:text-text-subtle-dark">Credit/Debit Card, UPI, or Wallets.</p>
+</div>
+<input class="custom-radio" id="online" name="payment_method" type="radio" value="online"/>
+</label>
+</div>
+</main>
+<!-- Sticky Footer -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface-light/80 p-4 pt-3 backdrop-blur-sm dark:bg-surface-dark/80" style="border-top: 1px solid rgba(122, 186, 180, 0.3);">
+<!-- Order Summary -->
+<div class="mb-4 flex items-center justify-between">
+<p class="text-lg font-medium text-text-subtle-light dark:text-text-subtle-dark">Order Total</p>
+<p class="text-xl font-bold text-primary dark:text-text-dark">$45.50</p>
+</div>
+<!-- CTA Button -->
+<button class="w-full rounded-lg bg-accent py-4 text-center text-lg font-bold text-white shadow-lg shadow-accent/30 transition-colors hover:bg-accent/90 disabled:cursor-not-allowed disabled:bg-secondary/50 dark:shadow-accent/40">
+        Proceed to Confirm
+      </button>
+</footer>
+</div>
+</body></html>

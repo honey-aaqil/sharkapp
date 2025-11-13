@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Summary - AquaFresh</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+          darkMode: "class",
+          theme: {
+              extend: {
+                  colors: {
+                      "primary": "#0c39a1",
+                      "background-light": "#d2ceb2", /* From user request */
+                      "background-dark": "#101622",
+                      "primary-dark": "#071777",
+                      "primary-medium": "#0c3aa2",
+                      "accent": "#2DA9DC",
+                      "highlight": "#49F3F0",
+                      "secondary": "#7abab4",
+                      "card-bg": "#fcfbfa",
+                      "card-border": "rgba(122, 186, 180, 0.4)",
+                      "subtle-text": "#5a5542"
+                  },
+                  fontFamily: {
+                      "display": ["Inter", "sans-serif"]
+                  },
+                  borderRadius: {
+                      "DEFAULT": "1rem",
+                      "lg": "1.5rem",
+                      "xl": "2rem",
+                      "full": "9999px"
+                  },
+              },
+          },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden" style="padding-bottom: 100px;"> <!-- Padding for sticky footer -->
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-primary-dark dark:text-white flex size-12 shrink-0 items-center justify-start" data-icon="ArrowLeft" data-size="24px" data-weight="regular">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-primary-dark dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Order Summary</h2>
+</div>
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-4">
+<div class="h-2 w-2 rounded-full bg-secondary"></div>
+<div class="h-2 w-2 rounded-full bg-secondary"></div>
+<div class="h-2 w-2 rounded-full bg-primary-medium"></div>
+</div>
+<!-- Delivering To Section -->
+<div class="flex items-center justify-between px-4 pb-2 pt-4">
+<h3 class="text-primary-dark dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Delivering To</h3>
+<button class="text-primary-medium dark:text-accent text-sm font-medium leading-normal">Edit</button>
+</div>
+<div class="px-4">
+<div class="flex flex-col items-stretch justify-start rounded-lg bg-card-bg dark:bg-background-dark shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-card-border p-4">
+<div class="flex w-full flex-col items-stretch justify-center gap-1">
+<p class="text-subtle-text dark:text-gray-400 text-sm font-normal leading-normal">Alex Maverick</p>
+<p class="text-primary-dark dark:text-white text-base font-bold leading-tight tracking-[-0.015em]">205 Ocean Drive, Miami, FL 33139</p>
+<p class="text-subtle-text dark:text-gray-400 text-base font-normal leading-normal">+1 (555) 123-4567</p>
+</div>
+</div>
+</div>
+<!-- Payment Section -->
+<div class="flex items-center justify-between px-4 pb-2 pt-6">
+<h3 class="text-primary-dark dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Payment</h3>
+<button class="text-primary-medium dark:text-accent text-sm font-medium leading-normal">Edit</button>
+</div>
+<div class="px-4">
+<div class="flex flex-row items-center justify-start rounded-lg bg-card-bg dark:bg-background-dark shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-card-border p-4 gap-4">
+<img alt="Visa card logo" class="h-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxMeDU478mSy0U53XfNY0IIhr9UPUDtYekQzYufU6hCMIGAqn3LtKWV3bPV0f8bQlyfsQxc6LTYTHeM27zjCoENwFqiwwufCT76sxA-sf86cux9bfEL1h2xGv0MVPtuz37XgiuZik0UAgQWLR8pyCv3LGPeyCiPcyqxaIEHkdv94yip5epR4Pf6yY06CfliYEKgZbZZyu7jEGQuWWrW9sySBn3vpeGBsLbnq_tk5amERYDl_KwNtsFZ9jt_YqFtDwQmQbL2t7WjxyY"/>
+<p class="text-primary-dark dark:text-white text-base font-medium leading-tight">VISA **** **** **** 1234</p>
+</div>
+</div>
+<!-- Items Section -->
+<div class="px-4 pb-2 pt-6">
+<h3 class="text-primary-dark dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Items in your cart</h3>
+</div>
+<div class="flex flex-col gap-4 px-4">
+<!-- Item 1 -->
+<div class="flex items-center justify-start rounded-lg bg-card-bg dark:bg-background-dark shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-card-border p-3 gap-4">
+<img alt="Fresh Atlantic Salmon fillet on a white background" class="h-20 w-20 shrink-0 rounded-md object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClr2Vrz_gvCqGiyX8Tw6mPs7fVktLNUlr6Q1ixttXc4FHpbRG30Ohl8pbEFfQV4WqwGCFs1zSzf0c7S1U62xT1t3-tIkp1FBn8An-_Nrr9quoIEpSWe4r6MCd3Io2N-D80h_QcdV9T2YFuZQ_QlMwi1Xfa1IqMGiCr7aWWx3TQ27wo1oSjMYNcyqoDShc8H62EqGdRRk22j8qGrbTF6qAYVSPBDIaL8oBDv1w9KBVU_3c46p-e3NxZDX9IrfBpVko1JIBWUyiInC71"/>
+<div class="flex w-full flex-col items-start justify-center">
+<p class="text-primary-dark dark:text-white text-base font-bold leading-tight">Fresh Atlantic Salmon</p>
+<p class="text-subtle-text dark:text-gray-400 text-sm font-normal">Qty: 1, 1.5 lbs</p>
+<p class="text-primary-dark dark:text-white text-base font-medium mt-1">$22.50</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center justify-start rounded-lg bg-card-bg dark:bg-background-dark shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-card-border p-3 gap-4">
+<img alt="A dozen fresh oysters on ice" class="h-20 w-20 shrink-0 rounded-md object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASe5tAtudgK4h_to-C6ZMJyzEtQ_PzluhoE8TI7O7bWfSBT5t-jPt_jOseRuOV8zKA5LPqEmBcu93jNCkT67wGeovF6lFVMM0xeRCrRAeLAmZY6H1XaNilQCCiYWlqtwabFJb34iWWMg2F16daXXyCA2bt9Di8c3MvA1z5nq95YhJvXd-T5GJHATPC1tHUl_bn8RhQT8VlP2Tic4baUdvJ8Uh7TGe5owyvp7hlWDL6gcxbbkjWTJHYBHkcpcjI6hTYHosKX2m7s6iH"/>
+<div class="flex w-full flex-col items-start justify-center">
+<p class="text-primary-dark dark:text-white text-base font-bold leading-tight">Pacific Oysters</p>
+<p class="text-subtle-text dark:text-gray-400 text-sm font-normal">Qty: 12</p>
+<p class="text-primary-dark dark:text-white text-base font-medium mt-1">$18.00</p>
+</div>
+</div>
+</div>
+<!-- Order Total Section -->
+<div class="px-4 pb-2 pt-6">
+<h3 class="text-primary-dark dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Order Total</h3>
+</div>
+<div class="px-4">
+<div class="flex flex-col gap-3 rounded-lg bg-card-bg dark:bg-background-dark shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-card-border p-4">
+<div class="flex items-center justify-between">
+<p class="text-subtle-text dark:text-gray-400 text-base font-normal">Subtotal</p>
+<p class="text-primary-dark dark:text-white text-base font-medium">$40.50</p>
+</div>
+<div class="flex items-center justify-between">
+<p class="text-subtle-text dark:text-gray-400 text-base font-normal">Delivery Fee</p>
+<p class="text-primary-dark dark:text-white text-base font-medium">$5.00</p>
+</div>
+<div class="flex items-center justify-between">
+<p class="text-subtle-text dark:text-gray-400 text-base font-normal">Taxes</p>
+<p class="text-primary-dark dark:text-white text-base font-medium">$3.24</p>
+</div>
+<div class="my-2 border-t border-dashed border-secondary"></div>
+<div class="flex items-center justify-between">
+<p class="text-primary-dark dark:text-white text-lg font-bold">Grand Total</p>
+<p class="text-accent dark:text-highlight text-xl font-bold">$48.74</p>
+</div>
+</div>
+</div>
+<!-- Sticky Footer / CTA -->
+<div class="fixed bottom-0 left-0 right-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 border-t border-secondary/50">
+<button class="flex w-full min-w-[84px] max-w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-4 bg-primary-medium text-white text-lg font-bold leading-normal shadow-lg shadow-primary-medium/30">
+<span class="truncate">Confirm Order</span>
+</button>
+</div>
+</div>
+</body></html>
